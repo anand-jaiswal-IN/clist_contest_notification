@@ -1,0 +1,23 @@
+from dotenv import load_dotenv
+from os import getenv
+
+load_dotenv()
+
+CLIST_USERNAME = getenv("CLIST_USERNAME")
+CLIST_API_KEY = getenv("CLIST_API_KEY")
+
+
+EMAIL_FROM = getenv("EMAIL_FROM")
+EMAIL_TO = getenv("EMAIL_TO")
+EMAIL_PASSWORD = getenv("EMAIL_PASSWORD")
+EMAIL_SMTP_SERVER = getenv("EMAIL_SMTP_SERVER")
+EMAIL_SMTP_PORT = getenv("EMAIL_SMTP_PORT")
+
+LOCAL_TIMEZONE = getenv("LOCAL_TIMEZONE")
+
+
+SCOPES = getenv("SCOPES")
+GOOGLE_CALENDAR_CREDENTIALS_FILE = getenv("GOOGLE_CALENDAR_CREDENTIALS_FILE")
+
+
+CONTESTS_HOST = getenv("CONTESTS_HOST")
